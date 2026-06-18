@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "015a9f0c64da5775d39ffbc4",
+    "fullName": "Test Admin",
+    "email": "admin@ootytd.com",
+    "mobileNumber": "9988776655",
+    "password": "$2a$10$ekMe/m8R//1c2QdXOZOp8eqGjWpJlkOkfeVN8sh8AnJgdcA9lf.Ym",
+    "role": "admin",
+    "otp": "634474",
+    "otpExpires": "2026-06-18T05:35:36.805Z",
+    "isVerified": false,
+    "createdAt": 1781760336806
+  }
+]

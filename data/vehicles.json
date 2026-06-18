@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "e8bcc6891bfe1fa586fc1441",
+    "name": "Swift",
+    "category": "hatchback",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 12,
+    "image": "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "7c6a18214505d51ca801f917",
+    "name": "WagonR",
+    "category": "hatchback",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 11,
+    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "dc4b7d03f6f763341320d032",
+    "name": "Dzire",
+    "category": "sedan",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 14,
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "8730c6b8c1f172dc5a6d39fd",
+    "name": "Etios",
+    "category": "sedan",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 15,
+    "image": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "5a6ce10b436a61d280a66d10",
+    "name": "Innova Crysta",
+    "category": "suv",
+    "seatingCapacity": 7,
+    "acType": "ac",
+    "pricePerKm": 20,
+    "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "9dce9684f5eb00a09175271c",
+    "name": "Ertiga",
+    "category": "suv",
+    "seatingCapacity": 6,
+    "acType": "ac",
+    "pricePerKm": 16,
+    "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "5e2284cc1c3a877432eb18ee",
+    "name": "BMW 5 Series",
+    "category": "luxury",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 35,
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "858f54fcfe582d88791075c2",
+    "name": "Mercedes E-Class",
+    "category": "luxury",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 40,
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  },
+  {
+    "_id": "d029adf90513b7e7e3aa01fa",
+    "name": "Audi A6",
+    "category": "luxury",
+    "seatingCapacity": 4,
+    "acType": "ac",
+    "pricePerKm": 38,
+    "image": "https://images.unsplash.com/photo-1606896328312-74e1758e7de7?auto=format&fit=crop&w=400&q=80",
+    "isAvailable": true
+  }
+]

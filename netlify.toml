@@ -1,0 +1,31 @@
+# Netlify Configuration File
+# For Ooty Travel Designer
+
+[build]
+  # Tell Netlify that the static frontend files are inside the public folder
+  publish = "public"
+
+# Redirect rules for clean URLs (multi-page application routing)
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/dashboard.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog"
+  to = "/blog.html"
+  status = 200
+
+# Proxy API requests to the backend server.
+# REPLACE the URL below with your actual deployed backend URL (e.g., on Render, Railway, or Heroku)
+# For local development with Netlify Dev, this will proxy to your local server (e.g., http://localhost:5000)
+[[redirects]]
+  from = "/api/*"
+  to = "http://localhost:5000/api/:splat"
+  status = 200
+  force = true

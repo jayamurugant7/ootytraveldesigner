@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "c88211da0073773377080c03",
+    "title": "Top 10 Attractions in Ooty for First-Time Travelers",
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=600&q=80",
+    "description": "Explore Ooty's best landmarks including Ooty Lake, Doddabetta Peak, Pykara Falls, and the famous Toy Train ride. Plan your weekend trip easily with these key insights.",
+    "category": "Travel Guide",
+    "author": "Ooty Travel Designer Admin",
+    "createdAt": 1781760309223
+  },
+  {
+    "_id": "763a71312d787edf83ae42e8",
+    "title": "A Guide to Booking the Perfect Cab Package in South India",
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80",
+    "description": "Understanding travel fares, selecting the right vehicles (Hatchbacks vs. SUVs), and planning optimal itineraries for scenic road trips across Tamil Nadu, Kerala, and Karnataka.",
+    "category": "Tips & Hacks",
+    "author": "Ooty Travel Designer Admin",
+    "createdAt": 1781760309224
+  }
+]

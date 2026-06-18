@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "55e6579c889fe496c370c9bd",
+    "name": "Rajesh Kumar",
+    "rating": 5,
+    "review": "Had an amazing family trip to Ooty. The Innova cab was extremely clean, and the driver was very polite and knew all the local spots.",
+    "image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "isApproved": true,
+    "createdAt": 1781760309221
+  },
+  {
+    "_id": "7f58d6e02bef3ea8c9f58076",
+    "name": "Anjali Menon",
+    "rating": 5,
+    "review": "Booked a Kerala honeymoon package. Everything from hotels to houseboats and taxi transport was meticulously planned. Superb service!",
+    "image": "https://randomuser.me/api/portraits/women/44.jpg",
+    "isApproved": true,
+    "createdAt": 1781760309222
+  },
+  {
+    "_id": "0a50fb5f6c3ea6aaa6f15c70",
+    "name": "Arjun Gowda",
+    "rating": 4,
+    "review": "Excellent taxi service in Bangalore and Mysore. Driver arrived on time and pricing was completely transparent. Will hire again.",
+    "image": "https://randomuser.me/api/portraits/men/85.jpg",
+    "isApproved": true,
+    "createdAt": 1781760309222
+  }
+]

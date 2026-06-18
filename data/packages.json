@@ -1,0 +1,77 @@
+[
+  {
+    "_id": "323dcb019ca3b129e2e81b24",
+    "name": "Ooty 2 Days Package",
+    "duration": "2 Days / 1 Night",
+    "price": 4999,
+    "inclusions": [
+      "Sightseeing Private Cab",
+      "Comfortable Hotel Room",
+      "Tea Estates Entry",
+      "Ooty Lake Boating"
+    ],
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80",
+    "description": "A brief yet refreshing trip to the beautiful hill station of Ooty. Ideal for weekend getaways.",
+    "createdAt": 1781760309215
+  },
+  {
+    "_id": "6651563719ea9546cea73b31",
+    "name": "Ooty 3 Days Package",
+    "duration": "3 Days / 2 Nights",
+    "price": 7499,
+    "inclusions": [
+      "Full Cab Sightseeing Ooty & Coonoor",
+      "Premium 3-Star Hotel",
+      "Daily Complimentary Breakfast",
+      "Toy Train Experience"
+    ],
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=600&q=80",
+    "description": "Explore both Ooty and Coonoor at leisure. Travel comfortably with our experienced tour driver.",
+    "createdAt": 1781760309215
+  },
+  {
+    "_id": "51e297a6b845bf402b8f71a2",
+    "name": "Kerala 5 Days Package",
+    "duration": "5 Days / 4 Nights",
+    "price": 14999,
+    "inclusions": [
+      "Munnar Tea Hills Tour",
+      "Alleppey Houseboat Stay",
+      "All Entry Tickets Included",
+      "Driver Allowance & Tolls"
+    ],
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=600&q=80",
+    "description": "Unravel the wonders of God's Own Country. Explore mist-filled valleys, houseboats, and scenic backwaters.",
+    "createdAt": 1781760309215
+  },
+  {
+    "_id": "151c8fa10203fb44a49578bb",
+    "name": "Coorg Scenic Tour Package",
+    "duration": "3 Days / 2 Nights",
+    "price": 8999,
+    "inclusions": [
+      "Abbey Falls & Talakaveri Visit",
+      "Premium Forest Resort Room",
+      "Estate Coffee Tasting",
+      "Airport Pick & Drop Cab"
+    ],
+    "image": "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&w=600&q=80",
+    "description": "Visit the Scotland of India. Breathe in the crisp mountain air and stroll through lush green coffee gardens.",
+    "createdAt": 1781760309216
+  },
+  {
+    "_id": "5e08b81900909ef42ec0c2c2",
+    "name": "Heritage Mysore Package",
+    "duration": "2 Days / 1 Night",
+    "price": 3999,
+    "inclusions": [
+      "Mysore Palace Tickets",
+      "Brindavan Gardens Cab Sightseeing",
+      "Hotel Accommodation",
+      "English Speaking Guide Driver"
+    ],
+    "image": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=600&q=80",
+    "description": "Immerse yourself in history and royal grandeur. Experience the beautiful illuminated palace gates.",
+    "createdAt": 1781760309216
+  }
+]

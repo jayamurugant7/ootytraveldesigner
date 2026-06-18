@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Ooty Travel Designer | Cab Services & Tour Packages in South India</title>
+  <meta name="description" content="Ooty Travel Designer provides premium cab booking, sightseeing tours, airport transfers, and tailored tour packages across Tamil Nadu, Kerala, and Karnataka. Book Dzire, Innova, and luxury cars at cheap rates.">
+  <link rel="canonical" href="http://localhost:5000/">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="http://localhost:5000/">
+  <meta property="og:title" content="Ooty Travel Designer | Cab Services & Tour Packages">
+  <meta property="og:description" content="Premium cab booking, sightseeing tours, airport transfers, and tailored tour packages across Tamil Nadu, Kerala, and Karnataka.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Ooty Travel Designer",
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=600&q=80",
+    "url": "http://localhost:5000",
+    "telephone": "+919876543210",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Commercial Road",
+      "addressLocality": "Ooty",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "643001",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Tamil Nadu", "Kerala", "Karnataka"]
+  }
+  </script>
+
+  <!-- PWA Manifest & Theme Color -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0D6EFD">
+
+  <!-- CSS Dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-navbar py-3 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="/index.html">
+        <span class="fs-4 fw-extrabold text-primary" style="font-family: 'Outfit', sans-serif; letter-spacing: -0.5px;">
+          <i class="bi bi-compass-fill me-1"></i> OOTY TRAVEL <span class="text-success">DESIGNER</span>
+        </span>
+      </a>
+      
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="#heroSection" data-translate="nav_home">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="#servicesSection" data-translate="nav_services">Services</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="#destinationsSection" data-translate="nav_destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="#fleetSection" data-translate="nav_fleet">Fleet</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="#packagesSection" data-translate="nav_packages">Packages</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="/blog.html" data-translate="nav_blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="#contactSection" data-translate="nav_contact">Contact</a></li>
+          
+          <!-- Language Selector -->
+          <li class="nav-item ms-2">
+            <select class="form-select form-select-sm rounded-pill border-primary" id="langSelector" style="font-size: 0.85rem;">
+              <option value="en">English</option>
+              <option value="ta">தமிழ் (Tamil)</option>
+              <option value="ml">മലയാളം (Malayalam)</option>
+              <option value="kn">ಕನ್ನಡ (Kannada)</option>
+            </select>
+          </li>
+        </ul>
+        
+        <!-- Auth Links injection -->
+        <ul class="navbar-nav ms-lg-3 align-items-center" id="authNavLinks">
+          <li class="nav-item">
+            <a class="nav-link fw-semibold btn btn-outline-primary px-3 py-1 rounded-pill ms-2" href="#" data-bs-toggle="modal" data-bs-target="#authModal" data-translate="nav_login">Login / Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner Section -->
+  <header id="heroSection" class="hero-banner">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7" data-aos="fade-right">
+          <h1 class="display-4 fw-extrabold mb-3 text-white" data-translate="hero_title" style="line-height: 1.15;">
+            Explore Tamil Nadu, Kerala & Karnataka with Ooty Travel Designer
+          </h1>
+          <p class="lead mb-4 text-light-50" data-translate="hero_subtitle">
+            Trusted Cab Services, Tour Packages & Comfortable Travel Experiences
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#bookingSection" class="btn btn-primary-custom" data-translate="btn_book_now">Book Now</a>
+            <a href="#packagesSection" class="btn btn-outline-light rounded-pill px-4 py-2" data-translate="btn_view_packages">View Packages</a>
+          </div>
+        </div>
+        
+        <div class="col-lg-5" data-aos="fade-left">
+          <!-- Quick Fare Estimate Widget -->
+          <div class="booking-widget">
+            <h4 class="fw-bold mb-3 text-center text-primary"><i class="bi bi-calculator"></i> Fare Calculator</h4>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Pickup Location</label>
+              <select class="form-select" id="bookingPickup">
+                <option value="" disabled selected>Select Origin</option>
+                <option value="Ooty">Ooty</option>
+                <option value="Coimbatore">Coimbatore</option>
+                <option value="Mysore">Mysore</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Kochi">Kochi</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Drop Location</label>
+              <select class="form-select" id="bookingDrop">
+                <option value="" disabled selected>Select Destination</option>
+                <option value="Ooty">Ooty</option>
+                <option value="Coonoor">Coonoor</option>
+                <option value="Kodaikanal">Kodaikanal</option>
+                <option value="Mysore">Mysore</option>
+                <option value="Coorg">Coorg</option>
+                <option value="Wayanad">Wayanad</option>
+                <option value="Munnar">Munnar</option>
+                <option value="Kochi">Kochi</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label class="form-label small fw-semibold">Vehicle Category</label>
+              <select class="form-select" id="bookingVehicleType">
+                <!-- Fleet options will load here dynamically -->
+              </select>
+            </div>
+            
+            <div class="d-none alert alert-info p-3 mb-0 rounded-3" id="calculatorResultCard">
+              <div class="d-flex justify-content-between small mb-1">
+                <span>Distance:</span>
+                <strong id="calcDistance">-</strong>
+              </div>
+              <div class="d-flex justify-content-between small mb-2">
+                <span>Avg Rate:</span>
+                <strong id="calcRate">-</strong>
+              </div>
+              <hr class="my-2">
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-semibold">Est. Total Fare:</span>
+                <span class="fs-5 fw-extrabold text-primary" id="calcTotal">-</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Us Section -->
+  <section class="py-5 bg-white" id="aboutSection">
+    <div class="container py-4">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="pe-lg-4">
+            <span class="text-primary fw-bold text-uppercase small" data-translate="about_title">About Us</span>
+            <h2 class="fw-bold my-3 text-dark">Your Premium South India Travel Partner</h2>
+            <p class="text-muted" data-translate="about_desc">
+              Ooty Travel Designer provides reliable cab services, customized tour packages, airport transfers and sightseeing trips across Tamil Nadu, Kerala and Karnataka.
+            </p>
+            <p class="text-muted">
+              We own and manage a diverse fleet of hatchbacks, sedans, utility vehicles, tempo travellers, and luxury models. Our focus is to provide top-quality luxury experiences with transparent per-KM billing, friendly bilingual drivers, and 24/7 client support.
+            </p>
+            <div class="d-flex gap-4 mt-4">
+              <div class="d-flex align-items-center">
+                <h3 class="fw-bold text-primary mb-0 me-2">15+</h3>
+                <span class="text-muted small">Years of<br>Experience</span>
+              </div>
+              <div class="d-flex align-items-center">
+                <h3 class="fw-bold text-success mb-0 me-2">50k+</h3>
+                <span class="text-muted small">Happy<br>Travelers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="position-relative rounded-4 overflow-hidden shadow">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=80" alt="Ooty Hills Tea estates road" class="w-100 h-100 object-fit-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-5" id="servicesSection">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" data-translate="services_title">Our Services</h2>
+        <p class="text-muted">Comprehensive transport solutions and tour designers for all traveler groups</p>
+      </div>
+      <div class="row" id="servicesContainer">
+        <!-- Dyn details go here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations Section -->
+  <section class="py-5 bg-white" id="destinationsSection">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" data-translate="nav_destinations">Popular Destinations</h2>
+        <p class="text-muted">Unravel beautiful hills, valleys, and architectural treasures across 3 states</p>
+      </div>
+      <div class="row" id="destinationsGrid">
+        <!-- Destination Cards -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet Section -->
+  <section class="py-5" id="fleetSection">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" data-translate="fleet_title">Our Fleet</h2>
+        <p class="text-muted">Select from comfortable hatchbacks, sedans, luxury saloons, or tempo travellers</p>
+      </div>
+      <div class="row" id="fleetSlider">
+        <!-- Fleet Cars -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Live Cab simulation & Map -->
+  <section class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2 class="fw-bold mb-3">Live Cab Tracking Simulation</h2>
+          <p class="text-muted">
+            Our enterprise system features real-time route monitoring and GPS tracking of all vehicles. Observe our simulated active trip pathways across major coordinates like Ooty, Mysore, Bangalore, and Munnar.
+          </p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check2-circle text-primary me-2"></i> Instant driver details dispatch</li>
+            <li class="mb-2"><i class="bi bi-check2-circle text-primary me-2"></i> Speed and route limit alerts</li>
+            <li class="mb-2"><i class="bi bi-check2-circle text-primary me-2"></i> SOS Emergency assistance integration</li>
+          </ul>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="live-cab-card" id="liveCabMap">
+            <!-- Simulated map widget -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour Packages Section -->
+  <section class="py-5" id="packagesSection">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" data-translate="packages_title">Tour Packages</h2>
+        <p class="text-muted">Designed tour bundles with dedicated cabs, premium stays, and site-seeing itineraries</p>
+      </div>
+      <div class="row" id="packagesContainer">
+        <!-- Packages -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-5 bg-white" id="testimonialsSection">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" data-translate="testimonials_title">Testimonials</h2>
+        <p class="text-muted">Here is what our customer families have to say about their travel guides</p>
+      </div>
+      
+      <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner" id="testimonialsSlider">
+          <!-- Dynamic reviews -->
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-primary rounded-circle p-2" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-primary rounded-circle p-2" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      
+      <div class="text-center mt-4">
+        <button class="btn btn-outline-primary rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#reviewModal">Submit a Review</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking and Contact Form Section -->
+  <section class="py-5" id="bookingSection">
+    <div class="container py-4">
+      <div class="row gy-5">
+        <!-- Left details -->
+        <div class="col-lg-5" data-aos="fade-up" id="contactSection">
+          <span class="text-primary fw-bold text-uppercase small" data-translate="contact_title">Contact Us</span>
+          <h2 class="fw-bold my-3 text-dark">Get in Touch with our Travel Planners</h2>
+          
+          <div class="d-flex align-items-center mb-4">
+            <div class="fs-3 text-primary me-3"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <div class="fw-bold">Phone Hotline</div>
+              <div class="text-muted">+91 98765 43210 / +91 98765 43211</div>
+            </div>
+          </div>
+          
+          <div class="d-flex align-items-center mb-4">
+            <div class="fs-3 text-primary me-3"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <div class="fw-bold">Email Desk</div>
+              <div class="text-muted">info@ootytraveldesigner.com</div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center mb-4">
+            <div class="fs-3 text-primary me-3"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <div class="fw-bold">Office Address</div>
+              <div class="text-muted">Ooty Travel Designer, Commercial Road, Ooty, Tamil Nadu 643001</div>
+            </div>
+          </div>
+          
+          <!-- Map embedding -->
+          <div class="rounded-3 overflow-hidden shadow-sm border mt-4" style="height: 200px;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m13!1d3910.82583854129!2d76.699898!3d11.411855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8bd84c5555555%3A0x8bb851ee6d066a33!2sCommercial%20Rd%2C%20Ooty%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" class="w-100 h-100 border-0" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+        
+        <!-- Booking form -->
+        <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+          <div class="card border-0 p-4 shadow-lg rounded-4 bg-white">
+            <h3 class="fw-bold text-primary mb-4" data-translate="booking_title">Book Your Journey</h3>
+            
+            <form id="mainBookingForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_name">Full Name</label>
+                  <input type="text" class="form-control py-2" id="bookingName" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_phone">Mobile Number</label>
+                  <input type="tel" class="form-control py-2" id="bookingPhone" required>
+                </div>
+                <div class="col-md-12">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_email">Email Address</label>
+                  <input type="email" class="form-control py-2" id="bookingEmail" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_pickup">Pickup Location</label>
+                  <input type="text" class="form-control py-2" id="bookingPickup" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_drop">Drop Location</label>
+                  <input type="text" class="form-control py-2" id="bookingDrop" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_date">Journey Date</label>
+                  <input type="date" class="form-control py-2" id="bookingDate" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_return">Return Date (Optional)</label>
+                  <input type="date" class="form-control py-2" id="bookingReturnDate">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_vehicle">Vehicle Type</label>
+                  <select class="form-select py-2" id="bookingVehicleType" required>
+                    <!-- Vehicles populate here dynamically -->
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_passengers">Number of Passengers</label>
+                  <input type="number" class="form-control py-2" id="bookingPassengers" min="1" max="50" required>
+                </div>
+                <div class="col-md-12">
+                  <label class="form-label fw-semibold text-dark small" data-translate="form_special">Special Requirements</label>
+                  <textarea class="form-control" id="bookingSpecial" rows="3" data-translate="form_special"></textarea>
+                </div>
+                
+                <div class="col-md-12 mt-4">
+                  <button type="submit" class="btn btn-primary-custom w-100 py-2 fs-5" data-translate="btn_submit_booking">Submit Booking</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Gallery Section -->
+  <section class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title" data-translate="gallery_title">Gallery</h2>
+        <p class="text-muted">A glimpse of scenic sights and travel logs in Ooty, Munnar and Mysore</p>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="rounded-3 overflow-hidden shadow-sm" style="height: 250px;">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=500&q=80" alt="Tea valleys Ooty" class="w-100 h-100 object-fit-cover hover-scale">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="rounded-3 overflow-hidden shadow-sm" style="height: 250px;">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=500&q=80" alt="Lake boating Ooty" class="w-100 h-100 object-fit-cover hover-scale">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="rounded-3 overflow-hidden shadow-sm" style="height: 250px;">
+            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=500&q=80" alt="Kerala backwaters boat" class="w-100 h-100 object-fit-cover hover-scale">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Floating Icon widget -->
+  <a href="https://wa.me/919876543210?text=Hi%20Ooty%20Travel%20Designer,%20I%20would%20like%20to%20enquire%20about%20cabs%20and%20tour%20packages." class="whatsapp-chat-widget" target="_blank">
+    <div class="whatsapp-tooltip">Chat with us on WhatsApp</div>
+    <div class="whatsapp-icon"><i class="bi bi-whatsapp"></i></div>
+  </a>
+
+  <!-- Premium Dark Footer -->
+  <footer class="dark-footer py-5">
+    <div class="container">
+      <div class="row gy-4 mb-4">
+        <div class="col-lg-4">
+          <h5 class="text-white fw-bold"><i class="bi bi-compass-fill"></i> OOTY TRAVEL DESIGNER</h5>
+          <p class="small text-light-50 mt-3" style="line-height: 1.6;">
+            Providing reliable, transparent per-KM cab rides, corporate rentals, airport transit and scenic hill-station tours across Tamil Nadu, Kerala, and Karnataka.
+          </p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#aboutSection" class="text-decoration-none">About Us</a></li>
+            <li class="mb-2"><a href="#servicesSection" class="text-decoration-none">Services</a></li>
+            <li class="mb-2"><a href="#fleetSection" class="text-decoration-none">Fleet List</a></li>
+            <li class="mb-2"><a href="#packagesSection" class="text-decoration-none">Packages</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Service Areas</h5>
+          <ul class="list-unstyled small">
+            <li class="mb-2">📍 Tamil Nadu (Ooty, Coonoor, Chennai)</li>
+            <li class="mb-2">📍 Kerala (Wayanad, Munnar, Kochi)</li>
+            <li class="mb-2">📍 Karnataka (Mysore, Coorg, Bangalore)</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Newsletter</h5>
+          <p class="small text-light-50">Subscribe for custom itineraries and discount travel packages.</p>
+          <div class="input-group">
+            <input type="email" class="form-control form-control-sm" placeholder="Email Address">
+            <button class="btn btn-sm btn-primary"><i class="bi bi-send"></i></button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom pt-4 text-center text-light-50 small">
+        <p class="mb-0">© 2026 Ooty Travel Designer. All Rights Reserved. Built for luxury travel.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AUTHENTICATION REGISTRATION MODAL -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card p-2">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <ul class="nav nav-pills justify-content-center mb-4" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="pills-login-tab" data-bs-toggle="pill" data-bs-target="#login-tab-pane" type="button" role="tab">Login</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="pills-register-tab" data-bs-toggle="pill" data-bs-target="#register-tab-pane" type="button" role="tab">Register</button>
+            </li>
+          </ul>
+          
+          <div class="tab-content" id="pills-tabContent">
+            <!-- Login Pane -->
+            <div class="tab-pane fade show active" id="login-tab-pane" role="tabpanel">
+              <form id="loginForm">
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Email Address</label>
+                  <input type="email" class="form-control" id="loginEmail" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Password</label>
+                  <input type="password" class="form-control" id="loginPassword" required>
+                </div>
+                <div class="text-end mb-3">
+                  <a href="#" class="small text-decoration-none" onclick="document.getElementById('login-tab-pane').classList.remove('show', 'active'); document.getElementById('forgot-tab-pane').classList.add('show', 'active');">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary-custom w-100 py-2">Sign In</button>
+              </form>
+            </div>
+            
+            <!-- Register Pane -->
+            <div class="tab-pane fade" id="register-tab-pane" role="tabpanel">
+              <form id="registerForm">
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Full Name</label>
+                  <input type="text" class="form-control" id="regName" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Email Address</label>
+                  <input type="email" class="form-control" id="regEmail" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Mobile Number</label>
+                  <input type="tel" class="form-control" id="regPhone" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Password</label>
+                  <input type="password" class="form-control" id="regPassword" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-semibold">Confirm Password</label>
+                  <input type="password" class="form-control" id="regConfirmPassword" required>
+                </div>
+                <button type="submit" class="btn btn-secondary-custom w-100 py-2">Create Account</button>
+              </form>
+            </div>
+
+            <!-- OTP Code Verification Pane -->
+            <div class="tab-pane fade" id="otp-tab-pane" role="tabpanel">
+              <h5 class="fw-bold text-center text-primary mb-3"><i class="bi bi-shield-check"></i> Enter Verification OTP</h5>
+              <p class="small text-muted text-center">A 6-digit OTP code has been sent. Enter it below to activate your account.</p>
+              <form id="otpForm">
+                <input type="hidden" id="otpEmail">
+                <div class="mb-4">
+                  <input type="text" class="form-control text-center fs-4 fw-bold" id="otpCode" placeholder="000000" maxlength="6" required>
+                </div>
+                <button type="submit" class="btn btn-primary-custom w-100 py-2">Verify Code</button>
+              </form>
+            </div>
+
+            <!-- Forgot Password Pane -->
+            <div class="tab-pane fade" id="forgot-tab-pane" role="tabpanel">
+              <h5 class="fw-bold mb-3 text-primary text-center">Recover Password</h5>
+              <form id="forgotForm">
+                <div class="mb-3">
+                  <label class="form-label small">Email Address</label>
+                  <input type="email" class="form-control" id="forgotEmail" required>
+                </div>
+                <button type="submit" class="btn btn-primary-custom w-100 py-2">Send Reset Code</button>
+              </form>
+            </div>
+
+            <!-- Reset Password Pane -->
+            <div class="tab-pane fade" id="reset-tab-pane" role="tabpanel">
+              <h5 class="fw-bold text-center text-primary mb-3">Reset Password</h5>
+              <form id="resetForm">
+                <input type="hidden" id="resetEmail">
+                <div class="mb-3">
+                  <label class="form-label small">OTP Code</label>
+                  <input type="text" class="form-control" id="resetOtp" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small">New Password</label>
+                  <input type="password" class="form-control" id="resetPasswordInput" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small">Confirm New Password</label>
+                  <input type="password" class="form-control" id="resetConfirmPasswordInput" required>
+                </div>
+                <button type="submit" class="btn btn-primary-custom w-100 py-2">Submit New Password</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBMIT TESTIMONIAL MODAL -->
+  <div class="modal fade" id="reviewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card p-3">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold text-primary">Write a Review</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="reviewForm">
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Your Name</label>
+              <input type="text" class="form-control" id="reviewName" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Rating (1 to 5 Stars)</label>
+              <select class="form-select" id="reviewRating" required>
+                <option value="5">⭐⭐⭐⭐⭐ (5/5)</option>
+                <option value="4">⭐⭐⭐⭐ (4/5)</option>
+                <option value="3">⭐⭐⭐ (3/5)</option>
+                <option value="2">⭐⭐ (2/5)</option>
+                <option value="1">⭐ (1/5)</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Write review</label>
+              <textarea class="form-control" id="reviewText" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary-custom w-100 py-2">Submit for Review</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+  <script src="/js/main.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

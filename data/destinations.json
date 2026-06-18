@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "ad67ebdb010a738379600654",
+    "name": "Ooty",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=400&q=80",
+    "description": "The Queen of Hill Stations, known for tea estates and scenic hills."
+  },
+  {
+    "_id": "2cf947ad1a62bbc1d3fd0466",
+    "name": "Coonoor",
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=400&q=80",
+    "description": "A quiet hill station with panoramic tea valleys and Sim's Park."
+  },
+  {
+    "_id": "a11ec36c913d86ed02712a15",
+    "name": "Kodaikanal",
+    "image": "https://images.unsplash.com/photo-1622308644420-b44c330f81d1?auto=format&fit=crop&w=400&q=80",
+    "description": "Princess of Hill Stations, featuring beautiful lakes and pine forests."
+  },
+  {
+    "_id": "3ac41cfc98c9a96661eb06b2",
+    "name": "Mysore",
+    "image": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=400&q=80",
+    "description": "The City of Palaces, rich in cultural heritage and royal grandeur."
+  },
+  {
+    "_id": "0aa7ee58a5325f56a24a05d7",
+    "name": "Coorg",
+    "image": "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&w=400&q=80",
+    "description": "Scotland of India, famous for coffee estates and misty weather."
+  },
+  {
+    "_id": "0289ff6c58818abe20fdd2c7",
+    "name": "Wayanad",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=400&q=80",
+    "description": "Land of paddy fields, offering caves, waterfalls and wildlife."
+  },
+  {
+    "_id": "ca72caa9dbe52aba58bc5a11",
+    "name": "Munnar",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=400&q=80",
+    "description": "Scenic hills of Kerala, filled with tea gardens and mist."
+  },
+  {
+    "_id": "96c62e23ed1faea98cf41c8e",
+    "name": "Kochi",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80",
+    "description": "Vibrant port city blending history with modern coastal charm."
+  },
+  {
+    "_id": "ade75be9a9868acc90e48fdb",
+    "name": "Bangalore",
+    "image": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=400&q=80",
+    "description": "Garden City and Silicon Valley of India, filled with parks and nightlife."
+  },
+  {
+    "_id": "cd03faaca342ade4becab87b",
+    "name": "Chennai",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=400&q=80",
+    "description": "Cultural gateway to South India with the famous Marina Beach."
+  }
+]

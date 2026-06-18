@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Ooty Travel Designer</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar Navigation -->
+      <nav class="col-md-3 col-lg-2 admin-sidebar d-flex flex-column p-3">
+        <a href="/index.html" class="d-flex align-items-center mb-4 text-white text-decoration-none">
+          <span class="fs-5 fw-bold"><i class="bi bi-compass-fill"></i> ADMIN PORTAL</span>
+        </a>
+        <hr class="bg-secondary">
+        <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+          <button class="nav-link text-start active" id="v-pills-dashboard-tab" data-bs-toggle="pill" data-bs-target="#v-pills-dashboard" type="button" role="tab"><i class="bi bi-speedometer2 me-2"></i> Dashboard</button>
+          <button class="nav-link text-start" id="v-pills-bookings-tab" data-bs-toggle="pill" data-bs-target="#v-pills-bookings" type="button" role="tab"><i class="bi bi-calendar2-week me-2"></i> Bookings</button>
+          <button class="nav-link text-start" id="v-pills-users-tab" data-bs-toggle="pill" data-bs-target="#v-pills-users" type="button" role="tab"><i class="bi bi-people me-2"></i> Users</button>
+          <button class="nav-link text-start" id="v-pills-fleet-tab" data-bs-toggle="pill" data-bs-target="#v-pills-fleet" type="button" role="tab"><i class="bi bi-car-front me-2"></i> Fleet</button>
+          <button class="nav-link text-start" id="v-pills-packages-tab" data-bs-toggle="pill" data-bs-target="#v-pills-packages" type="button" role="tab"><i class="bi bi-journal-bookmark me-2"></i> Packages</button>
+          <button class="nav-link text-start" id="v-pills-blogs-tab" data-bs-toggle="pill" data-bs-target="#v-pills-blogs" type="button" role="tab"><i class="bi bi-newspaper me-2"></i> Blogs</button>
+          <button class="nav-link text-start" id="v-pills-destinations-tab" data-bs-toggle="pill" data-bs-target="#v-pills-destinations" type="button" role="tab"><i class="bi bi-geo-alt me-2"></i> Destinations</button>
+          <button class="nav-link text-start" id="v-pills-testimonials-tab" data-bs-toggle="pill" data-bs-target="#v-pills-testimonials" type="button" role="tab"><i class="bi bi-star-fill me-2"></i> Reviews</button>
+          <button class="nav-link text-start" id="v-pills-enquiries-tab" data-bs-toggle="pill" data-bs-target="#v-pills-enquiries" type="button" role="tab"><i class="bi bi-envelope me-2"></i> Enquiries</button>
+          <button class="nav-link text-start" id="v-pills-logs-tab" data-bs-toggle="pill" data-bs-target="#v-pills-logs" type="button" role="tab"><i class="bi bi-journal-text me-2"></i> Activity Logs</button>
+        </div>
+        <hr class="bg-secondary mt-auto">
+        <button class="btn btn-sm btn-outline-danger w-100 rounded-pill" onclick="localStorage.clear(); window.location.href='/index.html'"><i class="bi bi-box-arrow-right"></i> Logout</button>
+      </nav>
+
+      <!-- Dashboard View panels -->
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4" style="background-color: #f8f9fc; min-height: 100vh;">
+        <div class="tab-content" id="v-pills-tabContent">
+          
+          <!-- Tab 1: Dashboard Statistics -->
+          <div class="tab-pane fade show active" id="v-pills-dashboard" role="tabpanel">
+            <h2 class="h3 fw-bold mb-4">Dashboard Overview</h2>
+            <div class="row g-3 mb-4">
+              <div class="col-md-4 col-lg-3">
+                <div class="card border-0 shadow-sm p-3 bg-white">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="text-muted small text-uppercase">Total Users</h6>
+                      <h3 class="fw-bold mb-0" id="statTotalUsers">-</h3>
+                    </div>
+                    <span class="fs-1 text-primary"><i class="bi bi-people"></i></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 col-lg-3">
+                <div class="card border-0 shadow-sm p-3 bg-white">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="text-muted small text-uppercase">Total Bookings</h6>
+                      <h3 class="fw-bold mb-0" id="statTotalBookings">-</h3>
+                    </div>
+                    <span class="fs-1 text-success"><i class="bi bi-calendar-check"></i></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 col-lg-3">
+                <div class="card border-0 shadow-sm p-3 bg-white">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="text-muted small text-uppercase">Pending Approvals</h6>
+                      <h3 class="fw-bold mb-0 text-warning" id="statPendingBookings">-</h3>
+                    </div>
+                    <span class="fs-1 text-warning"><i class="bi bi-clock"></i></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 col-lg-3">
+                <div class="card border-0 shadow-sm p-3 bg-white">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="text-muted small text-uppercase">Total Revenue</h6>
+                      <h3 class="fw-bold mb-0 text-success" id="statTotalRevenue">-</h3>
+                    </div>
+                    <span class="fs-1 text-success"><i class="bi bi-wallet2"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-4 bg-white">
+                  <h5 class="fw-bold mb-3"><i class="bi bi-building"></i> System Assets</h5>
+                  <div class="list-group list-group-flush">
+                    <div class="list-group-item d-flex justify-content-between">
+                      <span>Total Vehicles in Fleet</span>
+                      <strong id="statTotalVehicles">-</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                      <span>Total Tour Packages</span>
+                      <strong id="statTotalPackages">-</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                      <span>Completed Journeys</span>
+                      <strong id="statCompletedTrips">-</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Bookings Management -->
+          <div class="tab-pane fade" id="v-pills-bookings" role="tabpanel">
+            <h2 class="h3 fw-bold mb-4">Manage Bookings</h2>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Booking Ref</th>
+                      <th>Customer</th>
+                      <th>Trip Details</th>
+                      <th>Fare</th>
+                      <th>Booking Status</th>
+                      <th>Payment</th>
+                      <th>Invoice</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminBookingsTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: User Accounts -->
+          <div class="tab-pane fade" id="v-pills-users" role="tabpanel">
+            <h2 class="h3 fw-bold mb-4">Registered Accounts</h2>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Full Name</th>
+                      <th>Email</th>
+                      <th>Mobile Number</th>
+                      <th>Role</th>
+                      <th>Verification</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminUsersTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Fleet Manager -->
+          <div class="tab-pane fade" id="v-pills-fleet" role="tabpanel">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h2 class="h3 fw-bold mb-0">Manage Fleet</h2>
+              <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#addVehicleModal"><i class="bi bi-plus-lg"></i> Add Vehicle</button>
+            </div>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Image</th>
+                      <th>Vehicle Name</th>
+                      <th>Category</th>
+                      <th>Capacity</th>
+                      <th>AC Type</th>
+                      <th>Price Per KM</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminVehiclesTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 5: Package Manager -->
+          <div class="tab-pane fade" id="v-pills-packages" role="tabpanel">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h2 class="h3 fw-bold mb-0">Manage Tour Packages</h2>
+              <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#addPackageModal"><i class="bi bi-plus-lg"></i> Add Package</button>
+            </div>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Image</th>
+                      <th>Package Name</th>
+                      <th>Duration</th>
+                      <th>Base Price</th>
+                      <th>Inclusions</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminPackagesTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 6: Blog Manager -->
+          <div class="tab-pane fade" id="v-pills-blogs" role="tabpanel">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h2 class="h3 fw-bold mb-0">Manage Travel Blog</h2>
+              <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#addBlogModal"><i class="bi bi-plus-lg"></i> Add Article</button>
+            </div>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Image</th>
+                      <th>Title</th>
+                      <th>Category</th>
+                      <th>Author</th>
+                      <th>Created Date</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminBlogsTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 7: Destination Manager -->
+          <div class="tab-pane fade" id="v-pills-destinations" role="tabpanel">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h2 class="h3 fw-bold mb-0">Manage Destinations</h2>
+              <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#addDestinationModal"><i class="bi bi-plus-lg"></i> Add Destination</button>
+            </div>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Image</th>
+                      <th>Destination Name</th>
+                      <th>Description</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminDestinationsTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 8: Testimonial Reviews -->
+          <div class="tab-pane fade" id="v-pills-testimonials" role="tabpanel">
+            <h2 class="h3 fw-bold mb-4">Customer Reviews Moderation</h2>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Customer Name</th>
+                      <th>Rating</th>
+                      <th>Review Text</th>
+                      <th>Status / Approve</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminTestimonialsTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 9: Contact Enquiries -->
+          <div class="tab-pane fade" id="v-pills-enquiries" role="tabpanel">
+            <h2 class="h3 fw-bold mb-4">Manage Enquiries</h2>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>User Details</th>
+                      <th>Enquiry Message</th>
+                      <th>Reply Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminEnquiriesTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 10: Activity Logs -->
+          <div class="tab-pane fade" id="v-pills-logs" role="tabpanel">
+            <h2 class="h3 fw-bold mb-4">Admin Activity Logs</h2>
+            <div class="card border-0 shadow-sm bg-white p-3">
+              <div class="table-responsive">
+                <table class="table table-hover align-middle table-sm">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Timestamp</th>
+                      <th>Admin Email</th>
+                      <th>Action</th>
+                      <th>Details</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminLogsTable">
+                    <!-- Dynamic -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ADD VEHICLE MODAL -->
+  <div class="modal fade" id="addVehicleModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Add New Vehicle</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="addVehicleForm">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Model Name</label>
+              <input type="text" class="form-control" id="vehName" required placeholder="e.g. Swift, Dzire">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Category</label>
+              <select class="form-select" id="vehCategory" required>
+                <option value="hatchback">Hatchback</option>
+                <option value="sedan">Sedan</option>
+                <option value="suv">SUV</option>
+                <option value="luxury">Luxury</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Seating Capacity</label>
+              <input type="number" class="form-control" id="vehCapacity" required min="1" max="60">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">AC Type</label>
+              <select class="form-select" id="vehAcType" required>
+                <option value="ac">AC</option>
+                <option value="non-ac">Non-AC</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Price per KM (₹)</label>
+              <input type="number" class="form-control" id="vehPrice" required min="1" step="0.5">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Image URL</label>
+              <input type="url" class="form-control" id="vehImage" placeholder="https://unsplash.com/...">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary-custom w-100 py-2">Add Vehicle</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD PACKAGE MODAL -->
+  <div class="modal fade" id="addPackageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Add Tour Package</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="addPackageForm">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Package Name</label>
+              <input type="text" class="form-control" id="pkgName" required placeholder="e.g. Ooty 2 Days Package">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Duration</label>
+              <input type="text" class="form-control" id="pkgDuration" required placeholder="e.g. 2 Days / 1 Night">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Price (₹)</label>
+              <input type="number" class="form-control" id="pkgPrice" required min="1">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Inclusions (Comma separated list)</label>
+              <input type="text" class="form-control" id="pkgInclusions" required placeholder="Cab, Hotel Room, Tea Estate Tour">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Image URL</label>
+              <input type="url" class="form-control" id="pkgImage" placeholder="https://unsplash.com/...">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Description</label>
+              <textarea class="form-control" id="pkgDescription" rows="3" required></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary-custom w-100 py-2">Add Tour Package</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD BLOG MODAL -->
+  <div class="modal fade" id="addBlogModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Add Blog Article</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="addBlogForm">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Article Title</label>
+              <input type="text" class="form-control" id="blogTitle" required placeholder="e.g. Ooty Road Trip Guide">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Category</label>
+              <input type="text" class="form-control" id="blogCategory" required placeholder="e.g. Travel Guide, Tips">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Author</label>
+              <input type="text" class="form-control" id="blogAuthor" value="Ooty Travel Designer Admin">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Image URL</label>
+              <input type="url" class="form-control" id="blogImage" placeholder="https://unsplash.com/...">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Description Content</label>
+              <textarea class="form-control" id="blogDesc" rows="4" required></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary-custom w-100 py-2">Publish Article</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD DESTINATION MODAL -->
+  <div class="modal fade" id="addDestinationModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Add Destination</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="addDestinationForm">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Destination Name</label>
+              <input type="text" class="form-control" id="destName" required placeholder="e.g. Coonoor, Munnar">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Image URL</label>
+              <input type="url" class="form-control" id="destImage" placeholder="https://unsplash.com/...">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Short Description</label>
+              <textarea class="form-control" id="destDesc" rows="3" required></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary-custom w-100 py-2">Add Destination</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
